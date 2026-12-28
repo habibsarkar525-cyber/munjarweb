@@ -106,4 +106,9 @@ try{const r=await fetch('https://formsubmit.co/ajax/'+M,{method:'POST',headers:{
 catch(x){n.innerHTML='Sorry, the message could not be sent. Please email <a href="mailto:'+M+'" style="text-decoration:underline">'+M+'</a>';if(/activat/i.test(x.message))n.textContent='This form is waiting for activation. Please check the inbox of '+M+'.'}
 finally{btn.disabled=false}};
 document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.addEventListener('click',()=>{if(!navigator.clipboard)return;navigator.clipboard.writeText(M).then(()=>{const t=document.createElement('div');t.textContent='Email address copied: '+M;t.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#10233f;color:#fff;padding:12px 20px;border-radius:30px;font-size:14px;z-index:99;width:max-content;max-width:92%';document.body.appendChild(t);setTimeout(()=>t.remove(),3500)}).catch(()=>{})}));
-</script></body></html>
+</script>
+<script>
+window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>
